@@ -1,0 +1,40 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "mtr:vdl_citea",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/entity/vdl_citea" },
+      "geometry": "geometry.vdl_citea",
+      "animations": { "door": "controller.animation.vdl_citea.door" },
+      "render_controllers": [ "controller.render.mtr_vehicle" ]
+    },
+    "components": {
+      "minecraft:rideable": {
+        "seat_count": 4,
+        "seats": [
+          { "position": [1, 0.5, 0.25] },
+          { "position": [-0.5, 1.0, 0.5] },
+          { "position": [0.5, 1.0, -0.5] },
+          { "position": [-0.5, 1.0, -0.5] }
+        ],
+        "family_types": ["player"]
+      },
+      "minecraft:physics": {
+        "has_gravity": true,
+        "mass": 2000
+      },
+      "minecraft:collision_box": {
+        "width": 3,
+	"height": 3
+      },
+      "minecraft:variant": { "value": 0 }
+    },
+    "events": {
+      "open_doors": { "set_variant": { "value": 1 } },
+      "close_doors": { "set_variant": { "value": 0 } }
+    }
+  }
+}

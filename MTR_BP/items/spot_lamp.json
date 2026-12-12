@@ -1,0 +1,18 @@
+{
+    "format_version": "1.21.90",
+    "minecraft:item": {
+        "description": {
+            "identifier": "mtr:spot_lamp", // Same as the block's ID
+            "menu_category": {
+                "category": "equipment"
+            }
+        },
+        "components": {
+            "minecraft:icon": "spot_lamp",
+            "minecraft:block_placer": {
+                "block": "mtr:spot_lamp",
+                "replace_block_item": true
+            }
+        }
+    }
+}

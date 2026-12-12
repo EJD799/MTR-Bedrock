@@ -1,0 +1,74 @@
+{
+    "format_version": "1.21.30",
+    "minecraft:block": {
+        "description": {
+            "identifier": "mtr:light_lantern",
+            "menu_category": {
+                "category": "equipment"
+            },
+	    "traits": {
+		"minecraft:placement_direction": {
+		    "enabled_states": ["minecraft:cardinal_direction"],
+		    "y_rotation_offset": 180
+		}
+	    }
+        },
+        "components": {
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 0
+            },
+            "minecraft:destructible_by_explosion": {
+                "explosion_resistance": 999
+            },
+            "minecraft:map_color": "#ffffff",
+	    "minecraft:geometry": "geometry.light_lantern",
+	    "minecraft:material_instances": {
+    		"*": {
+        	    "texture": "mtr:light_1"
+    		},
+    		"light_1": {
+        	    "texture": "mtr:light_1",
+		    "emissive": true
+    		},
+    		"light_gray_concrete": {
+        	    "texture": "mtr:light_gray_concrete"
+    		}
+	    },
+	    "minecraft:selection_box": {
+		"origin": [-8, 0, -8],
+		"size": [16, 8, 16]
+	    },
+	    "minecraft:light_emission": 15
+	},
+	"permutations": [
+  // Facing north
+  {
+    "condition": "q.block_state('minecraft:cardinal_direction') == 'north'",
+    "components": {
+      "minecraft:transformation": { "rotation": [0, 180, 0] }
+    }
+  },
+  // Facing west
+  {
+    "condition": "q.block_state('minecraft:cardinal_direction') == 'west'",
+    "components": {
+      "minecraft:transformation": { "rotation": [0, -90, 0] }
+    }
+  },
+  // Facing south
+  {
+    "condition": "q.block_state('minecraft:cardinal_direction') == 'south'",
+    "components": {
+      "minecraft:transformation": { "rotation": [0, 0, 0] }
+    }
+  },
+  // Facing east
+  {
+    "condition": "q.block_state('minecraft:cardinal_direction') == 'east'",
+    "components": {
+      "minecraft:transformation": { "rotation": [0, 90, 0] }
+    }
+  }
+]
+    }
+}

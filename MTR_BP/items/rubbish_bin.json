@@ -1,0 +1,18 @@
+{
+    "format_version": "1.21.90",
+    "minecraft:item": {
+        "description": {
+            "identifier": "mtr:rubbish_bin", // Same as the block's ID
+            "menu_category": {
+                "category": "equipment"
+            }
+        },
+        "components": {
+            "minecraft:icon": "rubbish_bin",
+            "minecraft:block_placer": {
+                "block": "mtr:rubbish_bin",
+                "replace_block_item": true
+            }
+        }
+    }
+}

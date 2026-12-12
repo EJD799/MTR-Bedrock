@@ -1,0 +1,71 @@
+{
+    "format_version": "1.21.30",
+    "minecraft:block": {
+        "description": {
+            "identifier": "mtr:ticket_barrier_top",
+            "menu_category": {
+                "category": "none"
+            },
+	    "traits": {
+		"minecraft:placement_direction": {
+		    "enabled_states": ["minecraft:cardinal_direction"],
+		    "y_rotation_offset": 180
+		}
+	    }
+        },
+        "components": {
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 0.5
+            },
+            "minecraft:destructible_by_explosion": {
+                "explosion_resistance": 999
+            },
+            "minecraft:map_color": "#E06100",
+	    "minecraft:geometry": "geometry.ticket_barrier_entrance",
+	    "minecraft:material_instances": {
+    		"*": {
+        	    "texture": "mtr:blank",
+		    "render_method": "alpha_test"
+    		}
+	    },
+	    "minecraft:collision_box": {
+		"origin": [-8, 0, -8],
+		"size": [4, 16, 16]
+	    },
+	    "minecraft:selection_box": {
+		"origin": [-8, 0, -8],
+		"size": [4, 1, 16]
+	    }
+	},
+	"permutations": [
+  // Facing north
+  {
+    "condition": "q.block_state('minecraft:cardinal_direction') == 'north'",
+    "components": {
+      "minecraft:transformation": { "rotation": [0, 180, 0] }
+    }
+  },
+  // Facing west
+  {
+    "condition": "q.block_state('minecraft:cardinal_direction') == 'west'",
+    "components": {
+      "minecraft:transformation": { "rotation": [0, -90, 0] }
+    }
+  },
+  // Facing south
+  {
+    "condition": "q.block_state('minecraft:cardinal_direction') == 'south'",
+    "components": {
+      "minecraft:transformation": { "rotation": [0, 0, 0] }
+    }
+  },
+  // Facing east
+  {
+    "condition": "q.block_state('minecraft:cardinal_direction') == 'east'",
+    "components": {
+      "minecraft:transformation": { "rotation": [0, 90, 0] }
+    }
+  }
+]
+    }
+}

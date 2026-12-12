@@ -1,0 +1,15 @@
+{
+	"format_version": "1.21.30",
+	"minecraft:item": {
+		"description": {
+			"identifier": "mtr:railway_dashboard",
+			"menu_category": { "category": "equipment" }
+		},
+		"components": {
+			"minecraft:custom_components": [ "mtr:use_railway_dashboard" ],
+			"minecraft:max_stack_size": 1,
+			"minecraft:icon": "railway_dashboard",
+			"minecraft:allow_off_hand": true
+		}
+	}
+}

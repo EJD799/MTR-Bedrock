@@ -1,0 +1,92 @@
+{
+    "format_version": "1.21.30",
+    "minecraft:block": {
+        "description": {
+            "identifier": "mtr:ticket_barrier_exit",
+            "menu_category": {
+                "category": "equipment"
+            },
+	    "traits": {
+		"minecraft:placement_direction": {
+		    "enabled_states": ["minecraft:cardinal_direction"],
+		    "y_rotation_offset": 180
+		}
+	    }
+        },
+        "components": {
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 0.5
+            },
+            "minecraft:destructible_by_explosion": {
+                "explosion_resistance": 999
+            },
+            "minecraft:map_color": "#495B24",
+	    "minecraft:geometry": "geometry.ticket_barrier_exit",
+	    "minecraft:material_instances": {
+    		"*": {
+        	    "texture": "mtr:metal"
+    		},
+    		"metal": {
+        	    "texture": "mtr:metal"
+    		},
+    		"black": {
+        	    "texture": "mtr:black"
+    		},
+    		"ticket_processor": {
+        	    "texture": "mtr:ticket_processor"
+    		},
+    		"arrow_down_left": {
+        	    "texture": "mtr:arrow_down_left"
+    		},
+    		"green_concrete": {
+        	    "texture": "mtr:green_concrete"
+    		},
+    		"yellow_concrete": {
+        	    "texture": "mtr:yellow_concrete"
+    		}
+	    },
+	    "minecraft:collision_box": {
+		"origin": [-8, 0, -8],
+		"size": [4, 16, 16]
+	    },
+	    "minecraft:selection_box": {
+		"origin": [-8, 0, -8],
+		"size": [4, 16, 16]
+	    },
+	    "minecraft:tick": {
+		"interval_range": [10, 20],
+		"looping": true
+	    }
+	},
+	"permutations": [
+  // Facing north
+  {
+    "condition": "q.block_state('minecraft:cardinal_direction') == 'north'",
+    "components": {
+      "minecraft:transformation": { "rotation": [0, 180, 0] }
+    }
+  },
+  // Facing west
+  {
+    "condition": "q.block_state('minecraft:cardinal_direction') == 'west'",
+    "components": {
+      "minecraft:transformation": { "rotation": [0, -90, 0] }
+    }
+  },
+  // Facing south
+  {
+    "condition": "q.block_state('minecraft:cardinal_direction') == 'south'",
+    "components": {
+      "minecraft:transformation": { "rotation": [0, 0, 0] }
+    }
+  },
+  // Facing east
+  {
+    "condition": "q.block_state('minecraft:cardinal_direction') == 'east'",
+    "components": {
+      "minecraft:transformation": { "rotation": [0, 90, 0] }
+    }
+  }
+]
+    }
+}

@@ -1,0 +1,79 @@
+{
+    "format_version": "1.21.30",
+    "minecraft:block": {
+        "description": {
+            "identifier": "mtr:rubbish_bin",
+            "menu_category": {
+                "category": "equipment"
+            },
+	    "traits": {
+		"minecraft:placement_direction": {
+		    "enabled_states": ["minecraft:cardinal_direction"],
+		    "y_rotation_offset": 180
+		}
+	    }
+        },
+        "components": {
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 0.5
+            },
+            "minecraft:destructible_by_explosion": {
+                "explosion_resistance": 999
+            },
+            "minecraft:map_color": "#E06100",
+	    "minecraft:geometry": "geometry.rubbish_bin",
+	    "minecraft:material_instances": {
+    		"*": {
+        	    "texture": "mtr:metal"
+    		},
+    		"metal": {
+        	    "texture": "mtr:metal"
+    		},
+    		"rubbish": {
+        	    "texture": "mtr:rubbish"
+    		},
+    		"spit": {
+        	    "texture": "mtr:spit"
+    		}
+	    },
+	    "minecraft:collision_box": {
+		"origin": [-6, 0, -8],
+		"size": [12, 16, 5]
+	    },
+	    "minecraft:selection_box": {
+		"origin": [-6, 0, -8],
+		"size": [12, 16, 5]
+	    }
+	},
+	"permutations": [
+  // Facing north
+  {
+    "condition": "q.block_state('minecraft:cardinal_direction') == 'north'",
+    "components": {
+      "minecraft:transformation": { "rotation": [0, 180, 0] }
+    }
+  },
+  // Facing west
+  {
+    "condition": "q.block_state('minecraft:cardinal_direction') == 'west'",
+    "components": {
+      "minecraft:transformation": { "rotation": [0, -90, 0] }
+    }
+  },
+  // Facing south
+  {
+    "condition": "q.block_state('minecraft:cardinal_direction') == 'south'",
+    "components": {
+      "minecraft:transformation": { "rotation": [0, 0, 0] }
+    }
+  },
+  // Facing east
+  {
+    "condition": "q.block_state('minecraft:cardinal_direction') == 'east'",
+    "components": {
+      "minecraft:transformation": { "rotation": [0, 90, 0] }
+    }
+  }
+]
+    }
+}

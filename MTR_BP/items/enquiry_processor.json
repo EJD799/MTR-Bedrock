@@ -1,0 +1,18 @@
+{
+    "format_version": "1.21.90",
+    "minecraft:item": {
+        "description": {
+            "identifier": "mtr:enquiry_processor_bottom", // Same as the block's ID
+            "menu_category": {
+                "category": "equipment"
+            }
+        },
+        "components": {
+            "minecraft:icon": "enquiry_processor",
+            "minecraft:block_placer": {
+                "block": "mtr:enquiry_processor_bottom",
+                "replace_block_item": true
+            }
+        }
+    }
+}

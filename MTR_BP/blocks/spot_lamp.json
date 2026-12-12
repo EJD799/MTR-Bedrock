@@ -1,0 +1,39 @@
+{
+    "format_version": "1.21.60",
+    "minecraft:block": {
+        "description": {
+            "identifier": "mtr:spot_lamp",
+            "menu_category": {
+                "category": "equipment"
+            }
+        },
+        "components": {
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 0
+            },
+            "minecraft:destructible_by_explosion": {
+                "explosion_resistance": 999
+            },
+            "minecraft:map_color": "#ffffff",
+	    "minecraft:geometry": "geometry.spot_lamp",
+	    "minecraft:material_instances": {
+    		"*": {
+        	    "texture": "mtr:spot_lamp",
+		    "render_method": "alpha_test",
+		    "emissive": true
+    		},
+    		"spot_lamp": {
+        	    "texture": "mtr:spot_lamp",
+		    "render_method": "alpha_test",
+		    "emissive": true
+    		}
+	    },
+	    "minecraft:collision_box": false,
+	    "minecraft:selection_box": {
+		"origin": [-4, 15, -4],
+		"size": [8, 1, 8]
+	    },
+	    "minecraft:light_emission": 15
+	}
+    }
+}
