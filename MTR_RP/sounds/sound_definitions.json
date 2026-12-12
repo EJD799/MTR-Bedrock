@@ -1,0 +1,17 @@
+{
+	"format_version": "1.14.0",
+	"sound_definitions": {
+		"ticket_barrier": {
+			"category": "neutral",
+			"sounds": ["sounds/ticket_barrier"]
+		},
+		"ticket_barrier_concessionary": {
+			"category": "neutral",
+			"sounds": ["sounds/ticket_barrier_concessionary"]
+		},
+		"ticket_barrier_fail": {
+			"category": "neutral",
+			"sounds": ["sounds/ticket_processor_fail"]
+		}
+	}
+}

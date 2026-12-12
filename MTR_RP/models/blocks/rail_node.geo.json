@@ -1,0 +1,71 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.rail_node",
+				"texture_width": 16,
+				"texture_height": 16,
+				"visible_bounds_width": 2,
+				"visible_bounds_height": 2.5,
+				"visible_bounds_offset": [0, 0.75, 0]
+			},
+			"bones": [
+				{
+					"name": "bb_main",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{
+							"origin": [-8, 12, -0.5],
+							"size": [16, 4, 1],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [16, 4], "material_instance": "metal"},
+								"east": {"uv": [7.5, 0], "uv_size": [1, 4], "material_instance": "metal"},
+								"south": {"uv": [0, 0], "uv_size": [16, 4], "material_instance": "metal"},
+								"west": {"uv": [7.5, 0], "uv_size": [1, 4], "material_instance": "metal"},
+								"up": {"uv": [16, 8.5], "uv_size": [-16, -1], "material_instance": "metal"},
+								"down": {"uv": [16, 8.5], "uv_size": [-16, -1], "material_instance": "metal"}
+							}
+						},
+						{
+							"origin": [-8, 0, -2],
+							"size": [16, 1, 4],
+							"uv": {
+								"north": {"uv": [0, 15], "uv_size": [16, 1], "material_instance": "oak_log"},
+								"east": {"uv": [6, 15], "uv_size": [4, 1], "material_instance": "oak_log"},
+								"south": {"uv": [0, 15], "uv_size": [16, 1], "material_instance": "oak_log"},
+								"west": {"uv": [6, 15], "uv_size": [4, 1], "material_instance": "oak_log"},
+								"up": {"uv": [16, 10], "uv_size": [-16, -4], "material_instance": "oak_log"},
+								"down": {"uv": [16, 10], "uv_size": [-16, -4], "material_instance": "oak_log"}
+							}
+						},
+						{
+							"origin": [6, 1, -1],
+							"size": [1, 11, 2],
+							"uv": {
+								"north": {"uv": [14, 4], "uv_size": [1, 11], "material_instance": "metal"},
+								"east": {"uv": [7, 4], "uv_size": [2, 11], "material_instance": "metal"},
+								"south": {"uv": [1, 4], "uv_size": [1, 11], "material_instance": "metal"},
+								"west": {"uv": [7, 4], "uv_size": [2, 11], "material_instance": "metal"},
+								"up": {"uv": [2, 9], "uv_size": [-1, -2], "material_instance": "metal"},
+								"down": {"uv": [2, 9], "uv_size": [-1, -2], "material_instance": "metal"}
+							}
+						},
+						{
+							"origin": [-7, 1, -1],
+							"size": [1, 11, 2],
+							"uv": {
+								"north": {"uv": [1, 4], "uv_size": [1, 11], "material_instance": "metal"},
+								"east": {"uv": [7, 4], "uv_size": [2, 11], "material_instance": "metal"},
+								"south": {"uv": [14, 4], "uv_size": [1, 11], "material_instance": "metal"},
+								"west": {"uv": [7, 4], "uv_size": [2, 11], "material_instance": "metal"},
+								"up": {"uv": [15, 9], "uv_size": [-1, -2], "material_instance": "metal"},
+								"down": {"uv": [15, 9], "uv_size": [-1, -2], "material_instance": "metal"}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

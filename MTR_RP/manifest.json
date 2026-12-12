@@ -1,0 +1,26 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Minecraft Transit Railway RP",
+    "description": "MTR Mod by Jonathan Ho - Ported to Bedrock by EJD799",
+    "uuid": "84f6ee5e-1d7f-435a-94ef-602230bb9759",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 30]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "5a5510c5-5965-48af-a3b6-44cbaa434af5",
+      "version": [1, 0, 0]
+    }
+  ],
+  "metadata": {
+    "product_type":"addon"
+  },
+  "dependencies": [
+    {
+      "uuid": "f14cbd7b-b539-4a52-8d5d-f44c7cae5349",
+      "version": [1, 0, 0]
+    }
+  ]
+}

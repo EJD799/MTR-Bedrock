@@ -1,0 +1,69 @@
+## Items
+item.mtr:brush=Brush
+item.mtr:railway_dashboard=Railway Dashboard
+item.mtr:rail_connector_20=Rail Connector (20km/h)
+item.mtr:rail_connector_20_one_way=Rail Connector (20km/h, One Way)
+item.mtr:rail_connector_40=Rail Connector (40km/h)
+item.mtr:rail_connector_40_one_way=Rail Connector (40km/h, One Way)
+item.mtr:rail_connector_60=Rail Connector (60km/h)
+item.mtr:rail_connector_60_one_way=Rail Connector (60km/h, One Way)
+item.mtr:rail_connector_80=Rail Connector (80km/h)
+item.mtr:rail_connector_80_one_way=Rail Connector (80km/h, One Way)
+item.mtr:rail_connector_100=Rail Connector (100km/h)
+item.mtr:rail_connector_100_one_way=Rail Connector (100km/h, One Way)
+item.mtr:rail_connector_120=Rail Connector (120km/h)
+item.mtr:rail_connector_120_one_way=Rail Connector (120km/h, One Way)
+item.mtr:rail_connector_140=Rail Connector (140km/h)
+item.mtr:rail_connector_140_one_way=Rail Connector (140km/h, One Way)
+item.mtr:rail_connector_160=Rail Connector (160km/h)
+item.mtr:rail_connector_160_one_way=Rail Connector (160km/h, One Way)
+item.mtr:rail_connector_200=Rail Connector (200km/h)
+item.mtr:rail_connector_200_one_way=Rail Connector (200km/h, One Way)
+item.mtr:rail_connector_300=Rail Connector (300km/h)
+item.mtr:rail_connector_300_one_way=Rail Connector (300km/h, One Way)
+item.mtr:rail_connector_platform=Platform Rail Connector
+item.mtr:rail_connector_siding=Siding Rail Connector
+item.mtr:rail_connector_turn_back=Turn Back Rail Connector
+item.mtr:rail_connector_cable_car=Cable Car Rail Connector
+item.mtr:rail_connector_runway=Runway Rail Connector
+item.mtr:rail_remover=Rail Remover
+item.mtr:spot_lamp=Spot Lamp
+item.mtr:ticket_barrier_entrance=Ticket Barrier (Entrance)
+item.mtr:ticket_barrier_exit=Ticket Barrier (Exit)
+item.mtr:ticket_machine_bottom=Ticket Machine
+item.mtr:rubbish_bin=Rubbish Bin
+item.mtr:enquiry_processor_bottom=Enquiry Processor
+item.mtr:ticket_processor_auto_bottom=Ticket Processor
+item.mtr:ticket_processor_entrance_bottom=Ticket Processor (Entrance)
+item.mtr:ticket_processor_exit_bottom=Ticket Processor (Exit)
+
+## Blocks
+tile.mtr:rail_node.name=Rail Node
+tile.mtr:ticket_barrier_entrance.name=Ticket Barrier (Entrance)
+tile.mtr:ticket_barrier_exit.name=Ticket Barrier (Exit)
+tile.mtr:spot_lamp.name=Spot Lamp
+tile.mtr:light_lantern.name=Light Lantern
+tile.mtr:ticket_machine_bottom.name=Ticket Machine
+tile.mtr:ticket_machine_top.name=Ticket Machine
+tile.mtr:rubbish_bin.name=Rubbish Bin
+tile.mtr:enquiry_processor_bottom.name=Enquiry Processor
+tile.mtr:enquiry_processor_top.name=Enquiry Processor
+tile.mtr:ticket_processor_auto_bottom.name=Ticket Processor
+tile.mtr:ticket_processor_auto_top.name=Ticket Processor
+tile.mtr:ticket_processor_entrance_bottom.name=Ticket Processor (Entrance)
+tile.mtr:ticket_processor_entrance_top.name=Ticket Processor (Entrance)
+tile.mtr:ticket_processor_exit_bottom.name=Ticket Processor (Exit)
+tile.mtr:ticket_processor_exit_top.name=Ticket Processor (Exit)
+tile.mtr:lift_track_floor.name=Elevator Track (Floor)
+tile.mtr:lift_track_vertical.name=Elevator Track (Vertical)
+tile.mtr:lift_track_horizontal.name=Elevator Track (Horizontal)
+tile.mtr:lift_track_diagonal_bl.name=Elevator Track (Diagonal Bottom-Left)
+tile.mtr:lift_track_diagonal_br.name=Elevator Track (Diagonal Bottom-Right)
+tile.mtr:lift_track_diagonal_tl.name=Elevator Track (Diagonal Top-Left)
+tile.mtr:lift_track_diagonal_tr.name=Elevator Track (Diagonal Top-Right)
+
+## Entities
+entity.mtr:vdl_citea.name=VDL Citea
+
+## Other
+action.hint.exit.mtr:vdl_citea=Press SHIFT to dismount

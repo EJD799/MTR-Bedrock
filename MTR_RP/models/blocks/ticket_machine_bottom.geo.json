@@ -1,0 +1,56 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.ticket_machine_bottom",
+				"texture_width": 16,
+				"texture_height": 16,
+				"visible_bounds_width": 2,
+				"visible_bounds_height": 2.5,
+				"visible_bounds_offset": [0, 0.75, 0]
+			},
+			"bones": [
+				{
+					"name": "bb_main",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{
+							"origin": [-6, 0, -2],
+							"size": [12, 6, 10],
+							"uv": {
+								"north": {"uv": [2, 10], "uv_size": [12, 6], "material_instance": "black"},
+								"east": {"uv": [0, 10], "uv_size": [10, 6], "material_instance": "black"},
+								"south": {"uv": [2, 10], "uv_size": [12, 6], "material_instance": "black"},
+								"west": {"uv": [6, 10], "uv_size": [10, 6], "material_instance": "black"},
+								"down": {"uv": [14, 10], "uv_size": [-12, -10], "material_instance": "black"}
+							}
+						},
+						{
+							"origin": [-8, 11, -4],
+							"size": [16, 5, 12],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [16, 5], "material_instance": "metal"},
+								"east": {"uv": [0, 0], "uv_size": [12, 5], "material_instance": "metal"},
+								"south": {"uv": [0, 0], "uv_size": [16, 5], "material_instance": "metal"},
+								"west": {"uv": [4, 0], "uv_size": [12, 5], "material_instance": "metal"},
+								"down": {"uv": [16, 12], "uv_size": [-16, -12], "material_instance": "metal"}
+							}
+						},
+						{
+							"origin": [-8, 6, -2],
+							"size": [16, 5, 10],
+							"uv": {
+								"north": {"uv": [0, 5], "uv_size": [16, 5], "material_instance": "metal"},
+								"east": {"uv": [0, 5], "uv_size": [10, 5], "material_instance": "metal"},
+								"south": {"uv": [0, 5], "uv_size": [16, 5], "material_instance": "metal"},
+								"west": {"uv": [6, 5], "uv_size": [10, 5], "material_instance": "metal"},
+								"down": {"uv": [16, 10], "uv_size": [-16, -10], "material_instance": "metal"}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

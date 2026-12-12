@@ -1,0 +1,72 @@
+{
+    "resource_pack_name": "mtr",
+    "texture_name": "atlas.terrain",
+    "texture_data": {
+        "mtr:node_wood": {
+            "textures": "textures/blocks/node_wood"
+        },
+        "mtr:metal": {
+            "textures": "textures/blocks/metal"
+        },
+        "mtr:black": {
+            "textures": "textures/blocks/black"
+        },
+        "mtr:ticket_processor": {
+            "textures": "textures/blocks/ticket_processor"
+        },
+        "mtr:arrow_down_left": {
+            "textures": "textures/blocks/arrow_down_left"
+        },
+        "mtr:orange_concrete": {
+            "textures": "textures/blocks/orange"
+        },
+        "mtr:green_concrete": {
+            "textures": "textures/blocks/green"
+        },
+        "mtr:yellow_concrete": {
+            "textures": "textures/blocks/yellow"
+        },
+        "mtr:lime_concrete": {
+            "textures": "textures/blocks/lime"
+        },
+        "mtr:light_blue_concrete": {
+            "textures": "textures/blocks/light_blue"
+        },
+        "mtr:gray_concrete": {
+            "textures": "textures/blocks/gray"
+        },
+        "mtr:light_gray_concrete": {
+            "textures": "textures/blocks/light_gray"
+        },
+        "mtr:light_1": {
+            "textures": "textures/blocks/light_1"
+        },
+        "mtr:spot_lamp": {
+            "textures": "textures/blocks/spot_lamp"
+        },
+	"mtr:white": {
+	    "textures": "textures/blocks/white"
+	},
+	"mtr:ticket_machine": {
+	    "textures": "textures/blocks/ticket_machine"
+	},
+	"mtr:rubbish": {
+	    "textures": "textures/blocks/rubbish"
+	},
+	"mtr:spit": {
+	    "textures": "textures/blocks/spit"
+	},
+	"mtr:ticket_processor": {
+	    "textures": "textures/blocks/ticket_processor"
+	},
+	"mtr:enquiry_processor": {
+	    "textures": "textures/blocks/enquiry_processor"
+	},
+	"mtr:blank": {
+	    "textures": "textures/blocks/blank"
+	},
+	"mtr:smooth_stone": {
+	    "textures": "textures/blocks/smooth"
+	}
+    }
+}

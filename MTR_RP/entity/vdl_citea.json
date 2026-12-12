@@ -1,0 +1,12 @@
+{
+  "format_version": "1.19.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "mtr:vdl_citea",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/entity/vdl_citea" },
+      "geometry": { "default": "geometry.vdl_citea" },
+      "render_controllers": [ "controller.render.default" ]
+    }
+  }
+}

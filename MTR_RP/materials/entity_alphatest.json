@@ -1,0 +1,13 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:material": {
+    "description": {
+      "identifier": "entity_alphatest",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "casts_shadows": false,
+      "ambient": true
+    }
+  }
+}
